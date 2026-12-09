@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar — Biblioteca</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">Biblioteca</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Buscar</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+          <li><a href="devoluciones.html">Devoluciones</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <h1 class="page-title">Buscar libros</h1>
+
+    <section class="panel search-panel" aria-label="Buscador de catálogo">
+      <form id="form-buscar" class="search-form" novalidate>
+        <div class="field-group">
+          <label for="campo-busqueda">Título, autor o tema</label>
+          <input
+            id="campo-busqueda"
+            name="q"
+            type="search"
+            placeholder="Ej. usabilidad, diseño, accesible..."
+            autocomplete="off"
+          >
+        </div>
+        <div class="search-actions">
+          <button type="submit" class="btn-primary">Buscar</button>
+          <button type="button" id="btn-sugerir" class="btn-primary">Sugerir libro</button>
+        </div>
+      </form>
+
+      <div id="estado-busqueda" class="status-message" role="status" aria-live="polite"></div>
+
+      <section
+        id="panel-sugerencia"
+        class="ai-suggestion"
+        aria-label="Sugerencia generada por simulación de IA"
+        hidden
+      >
+        <div class="ai-header">
+          <span class="badge badge-ai">Simulación de IA</span>
+          <span class="ai-note">Datos de ejemplo</span>
+        </div>
+        <h2 id="sugerencia-titulo" class="ai-title"></h2>
+        <p id="sugerencia-motivo" class="ai-reason"></p>
+        <div class="ai-controls">
+          <button type="button" id="btn-ver-sugerencia" class="btn-primary">Ver detalle</button>
+          <button type="button" id="btn-descartar-sugerencia" class="btn-secondary">Descartar sugerencia</button>
+        </div>
+      </section>
+    </section>
+
+    <div class="search-layout">
+      <section class="panel" aria-labelledby="titulo-lista-libros">
+        <h2 id="titulo-lista-libros" class="section-title">Lista de libros</h2>
+        <ul id="lista-libros" class="book-list"></ul>
+      </section>
+
+      <section class="panel" aria-labelledby="titulo-detalle-libro" aria-live="polite">
+        <h2 id="titulo-detalle-libro" class="section-title">Detalle</h2>
+        <div id="detalle-libro" class="book-detail"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+

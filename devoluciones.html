@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devoluciones — Biblioteca</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">Biblioteca</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Buscar</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+          <li><a href="devoluciones.html" aria-current="page">Devoluciones</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <h1 class="page-title">Devoluciones</h1>
+    <div id="estado-devoluciones" class="status-message" role="status" aria-live="polite"></div>
+
+    <section aria-labelledby="titulo-lista-prestamos">
+      <h2 id="titulo-lista-prestamos" class="sr-only">Lista de préstamos actuales</h2>
+      <ul id="lista-prestamos" class="card-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+

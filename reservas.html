@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservas — Biblioteca</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">Biblioteca</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Buscar</a></li>
+          <li><a href="reservas.html" aria-current="page">Reservas</a></li>
+          <li><a href="devoluciones.html">Devoluciones</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <h1 class="page-title">Reservas</h1>
+    <div id="estado-reservas" class="status-message" role="status" aria-live="polite"></div>
+
+    <section aria-labelledby="titulo-lista-reservas">
+      <h2 id="titulo-lista-reservas" class="sr-only">Lista de reservas activas</h2>
+      <ul id="lista-reservas" class="card-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+
